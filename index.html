@@ -350,7 +350,7 @@ SIGNAL: [BUY or SELL or WAIT]
 REASON: [২ লাইনে বাংলায় সংক্ষিপ্ত বিশ্লেষণ এবং আনুমানিক কনফিডেন্স %]`;
 
         try {
-             url url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
+             const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
 
             const response = await fetch(url, {
                 method: 'POST',
