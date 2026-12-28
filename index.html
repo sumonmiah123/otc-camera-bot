@@ -212,7 +212,7 @@
     </div>
 
     <div class="info-bar">
-        <span>মডেল: Gemini 2.5 Flash</span>
+        <span>মডেল: Gemini 3.5 Flash-Lite</span>
         <span>মোড: নিরাপদ লোকাল কী (No Hardcode)</span>
     </div>
 </div>
@@ -350,7 +350,8 @@ SIGNAL: [BUY or SELL or WAIT]
 REASON: [২ লাইনে বাংলায় সংক্ষিপ্ত বিশ্লেষণ এবং আনুমানিক কনফিডেন্স %]`;
 
         try {
-            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+             url url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
+
             const response = await fetch(url, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
